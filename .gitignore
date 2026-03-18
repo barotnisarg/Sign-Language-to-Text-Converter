@@ -1,0 +1,6 @@
+dataset/
+venv/
+asl-alphabet.zip
+__pycache__/
+.DS_Store
+*.log
